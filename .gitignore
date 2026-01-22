@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+outputs/
+student_A/outputs/
+student_B/outputs/
+.DS_Store
